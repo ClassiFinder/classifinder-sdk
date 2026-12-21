@@ -296,9 +296,10 @@ Full list: [`GET /v1/types`](https://api.classifinder.ai/docs#/default/list_type
 
 ## Get an API Key
 
-Free tier: 60 requests/minute, 256 KB max payload.
+ClassiFinder is free and open source, with no paid version.
 
-Get your key at [classifinder.ai](https://classifinder.ai).
+- **Self-hosted (recommended):** any key you set in the server's `CLASSIFINDER_API_KEYS`. See the [self-host guide](https://classifinder.ai/self-host).
+- **Hosted:** get a free key at [classifinder.ai](https://classifinder.ai) to try it, limited to 60 requests/minute and 256 KB per request.
 
 ## Links
 
